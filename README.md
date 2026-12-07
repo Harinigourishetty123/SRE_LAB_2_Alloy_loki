@@ -422,7 +422,7 @@ Expected test log message:
 ```
 K3D ALLOY LOKI TEST LOG
 ```
-<img width="1917" height="1078" alt="Screenshot 2026-12-04 102347" src="https://github.com/user-attachments/assets/4c1e9efa-dbab-4960-ba7d-d7a92886f96c" />
+<img width="1917" height="872" alt="731787654-4c1e9efa-dbab-4960-ba7d-d7a92886f96c" src="https://github.com/user-attachments/assets/e1b32bf3-1c2c-48ac-91a2-fd0fbc60d1e9" />
 
 ### **Log Ingestion Verification**
 
