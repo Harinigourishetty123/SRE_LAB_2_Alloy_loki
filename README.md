@@ -1,4 +1,4 @@
-<img width="1917" height="878" alt="731787544-1290cec2-9158-4a10-ac23-8f36c4822b8b" src="https://github.com/user-attachments/assets/2f01af78-e968-4ec3-85fd-b56948d48cda" />It includes the project overview, architecture, prerequisites, installation commands, configuration, verification, troubleshooting, screenshots and learning outcomes.
+It includes the project overview, architecture, prerequisites, installation commands, configuration, verification, troubleshooting, screenshots and learning outcomes.
 
 In your Codespace terminal, run:
 
